@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#14262d">
+<title>Switchyard · Никита Ярославцев</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2314262d'/%3E%3Cpath d='M10 45l16-25h10L20 45zm23 0 16-25h8L41 45z' fill='%23ffac65'/%3E%3C/svg%3E"><link rel="stylesheet" href="style.css"></head>
+<body><main id="ride">
+ <h1 class="sr">Switchyard · Парк проектов Никиты Ярославцева</h1>
+ <div id="world" tabindex="0" role="application" aria-label="Вагонетка в парке проектов" aria-describedby="keyboardHelp"></div>
+ <p class="sr" id="keyboardHelp">Щёлкните по сцене, чтобы захватить мышь. Смотрите на джойстик по центру экрана, хватайте левой кнопкой и потяните. Клавиша Escape освобождает курсор. Можно использовать стрелки. Влево и вправо на старте выбирают ветку, на остановке меняют медиа. Вверх и вниз выбирают направление движения. Enter или пробел — видео. Home — старт. M — звук. C — в центр. Shift и стрелки — обзор.</p>
+ <div id="aim" class="aim" data-hand="false" aria-hidden="true"><span></span><svg width="26" height="28" viewBox="0 0 24 26" fill="none"><path d="M8.8 15.5V5.8a1.8 1.8 0 0 1 3.6 0v5.3-7a1.6 1.6 0 1 1 3.2 0v7.4-5.7a1.6 1.6 0 0 1 3.2 0v7.1-3.1a1.6 1.6 0 1 1 3.2 0l-.4 6.7a7 7 0 0 1-7 6.7h-1.1a6.1 6.1 0 0 1-4.9-2.4L3.7 14a1.8 1.8 0 0 1 2.7-2.2l2.4 3.7Z" fill="#fffdf7" stroke="#1b292e" stroke-width="1.25" stroke-linejoin="round"/></svg></div>
+ <div id="mouseHint" class="mouse-hint" aria-hidden="true">Щёлкните по сцене, чтобы включить обзор мышью <span>Esc — освободить курсор</span></div>
+ <p id="fallback" hidden>3D недоступно. Проекты можно прочитать в текстовом режиме.</p>
+ <a class="reading" href="#text" id="reading">Текстовый режим</a>
+</main>
+<section id="text" class="readingPage" hidden>
+ <div class="read-head"><div><p class="overline">SWITCHYARD / PROJECT INDEX</p><h2>Парк проектов</h2><p>Никита Ярославцев · Gameplay Programmer</p></div><button id="leaveReading">Вернуться в кабину</button></div>
+ <a href="https://yar-ick.github.io/interactive-cv/" target="_blank" rel="noopener">Полное резюме ↗</a>
+ <div id="indexRows"></div>
+</section>
+<p id="announce" class="sr" role="status" aria-live="polite"></p>
+<noscript><p class="nojs">Для поездки нужен JavaScript. <a href="https://yar-ick.github.io/interactive-cv/">Текстовое резюме</a>.</p></noscript>
+<script src="vendor/three.min.js"></script><script src="projects.js"></script><script src="software-view.js"></script><script src="media-loader.js"></script><script src="exhibits.js"></script><script src="cockpit.js"></script><script src="scene.js"></script><script src="audio.js"></script><script src="app.js"></script>
+</body></html>
